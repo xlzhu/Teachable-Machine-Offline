@@ -1,0 +1,5 @@
+{
+  "name": "Teachable Machine 离线版",
+  "description": "一个支持离线使用的 Teachable Machine 图像、音频和姿态分类工具，界面完全支持简体中文。",
+  "requestFramePermissions": ["camera", "microphone"]
+}
